@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Muhammad Saif (SaifCodes) — AI systems that answer from your data and cite their sources">
+  <defs>
+    <clipPath id="card">
+      <rect x="1" y="1" width="1198" height="318" rx="18" />
+    </clipPath>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140A05" />
+      <stop offset="55%" stop-color="#1A0E08" />
+      <stop offset="100%" stop-color="#241209" />
+    </linearGradient>
+    <radialGradient id="glowBottom" cx="28%" cy="100%" r="52%">
+      <stop offset="0%" stop-color="#E8500E" stop-opacity="0.24" />
+      <stop offset="55%" stop-color="#7A2306" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#7A2306" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowTopRight" cx="88%" cy="12%" r="44%">
+      <stop offset="0%" stop-color="#C2410C" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#C2410C" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; }
+      .step1 { animation: stepGlow 4.8s ease-in-out 0s infinite; }
+      .step2 { animation: stepGlow 4.8s ease-in-out 1.2s infinite; }
+      .step3 { animation: stepGlow 4.8s ease-in-out 2.4s infinite; }
+      .step4 { animation: stepGlow 4.8s ease-in-out 3.6s infinite; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes stepGlow {
+        0%, 100% { stroke: #382218; }
+        15%, 30% { stroke: #C2410C; }
+      }
+    </style>
+  </defs>
+
+  <!-- Warm Espresso Card Surface -->
+  <g clip-path="url(#card)">
+    <rect x="1" y="1" width="1198" height="318" fill="url(#bg)" />
+    <rect x="1" y="1" width="1198" height="318" fill="url(#glowBottom)" />
+    <rect x="1" y="1" width="1198" height="318" fill="url(#glowTopRight)" />
+  </g>
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="none" stroke="#3B251B" stroke-width="1.5" />
+
+  <!-- Left Editorial Zone -->
+  <g>
+    <circle cx="60" cy="44" r="8" fill="#FF5B14" fill-opacity="0.22" />
+    <circle class="pulse" cx="60" cy="44" r="4" fill="#FF5B14" />
+    <text x="76" y="48">
+      <tspan class="sans" font-size="14" font-weight="700" fill="#FFF6EF">SaifCodes.</tspan>
+      <tspan class="mono" font-size="11" font-weight="600" fill="#BFAEA2" letter-spacing="0.8">   IBM-CERTIFIED AI DEVELOPER</tspan>
+      <tspan class="mono" font-size="11.5" font-weight="500" fill="#FF9A5C">   ·   saifcodes.com</tspan>
+    </text>
+  </g>
+
+  <g>
+    <text class="sans" x="52" y="106" font-size="46" font-weight="800" fill="#FFF6EF" letter-spacing="-1.3">Muhammad Saif</text>
+    <text class="sans" x="52" y="144" font-size="19" font-weight="700" letter-spacing="-0.3">
+      <tspan fill="#FFF6EF">AI systems that answer from your data and </tspan><tspan fill="#FFC9A3">cite their sources.</tspan>
+    </text>
+    <text class="sans" x="52" y="174" font-size="13.5" font-weight="400" fill="#BFAEA2">Custom RAG systems, AI agents &amp; automation — built end to end, from demo to server.</text>
+  </g>
+
+  <line x1="52" y1="204" x2="696" y2="204" stroke="#3B251B" stroke-width="1" />
+
+  <!-- KPI Strip -->
+  <g>
+    <text class="sans" x="52" y="242" font-size="22" font-weight="700" fill="#FFF6EF">8+</text>
+    <text class="sans" x="52" y="264" font-size="11.5" font-weight="500" fill="#BFAEA2">Years building software</text>
+
+    <line x1="216" y1="224" x2="216" y2="270" stroke="#3B251B" stroke-width="1" />
+
+    <text class="sans" x="236" y="242" font-size="22" font-weight="700" fill="#FFF6EF">67+</text>
+    <text class="sans" x="236" y="264" font-size="11.5" font-weight="500" fill="#BFAEA2">Upwork projects · Top Rated</text>
+
+    <line x1="442" y1="224" x2="442" y2="270" stroke="#3B251B" stroke-width="1" />
+
+    <text class="sans" x="462" y="242" font-size="22" font-weight="700" fill="#FFF6EF">20+</text>
+    <text class="sans" x="462" y="264" font-size="11.5" font-weight="500" fill="#BFAEA2">AI systems shipped since 2023</text>
+  </g>
+
+  <!-- Right rag_pipeline.py Showcase Card -->
+  <g>
+    <rect x="738" y="34" width="418" height="252" rx="16" fill="#1D0F08" stroke="#3B251B" stroke-width="1.2" />
+    <line x1="738" y1="64" x2="1156" y2="64" stroke="#2F1C12" stroke-width="1" />
+
+    <!-- Window Bar -->
+    <circle cx="756" cy="49" r="3.5" fill="#4A3226" />
+    <circle cx="769" cy="49" r="3.5" fill="#4A3226" />
+    <circle cx="782" cy="49" r="3.5" fill="#4A3226" />
+    <text class="mono" x="947" y="53" text-anchor="middle" font-size="11" font-weight="500" fill="#BFAEA2">rag_pipeline.py</text>
+    <circle class="pulse" cx="1072" cy="49" r="3" fill="#FF9A5C" />
+    <text class="mono" x="1080" y="53" font-size="10.5" font-weight="500" fill="#FF9A5C">sample run</text>
+
+    <!-- Step 01 -->
+    <rect class="step1" x="756" y="74" width="382" height="26" rx="7" fill="#26140B" stroke="#382218" stroke-width="1" />
+    <text class="mono" x="768" y="91" font-size="10.5" font-weight="600" fill="#FF9A5C">01</text>
+    <text class="sans" x="796" y="91" font-size="12" font-weight="500" fill="#FFF6EF">Retrieve</text>
+    <text class="mono" x="1126" y="91" text-anchor="end" font-size="10.5" fill="#BFAEA2">done</text>
+
+    <!-- Step 02 -->
+    <rect class="step2" x="756" y="106" width="382" height="26" rx="7" fill="#26140B" stroke="#382218" stroke-width="1" />
+    <text class="mono" x="768" y="123" font-size="10.5" font-weight="600" fill="#FF9A5C">02</text>
+    <text class="sans" x="796" y="123" font-size="12" font-weight="500" fill="#FFF6EF">Rerank</text>
+    <text class="mono" x="1126" y="123" text-anchor="end" font-size="10.5" fill="#BFAEA2">done</text>
+
+    <!-- Step 03 -->
+    <rect class="step3" x="756" y="138" width="382" height="26" rx="7" fill="#26140B" stroke="#382218" stroke-width="1" />
+    <text class="mono" x="768" y="155" font-size="10.5" font-weight="600" fill="#FF9A5C">03</text>
+    <text class="sans" x="796" y="155" font-size="12" font-weight="500" fill="#FFF6EF">Reason</text>
+    <text class="mono" x="1126" y="155" text-anchor="end" font-size="10.5" fill="#BFAEA2">done</text>
+
+    <!-- Step 04 -->
+    <rect class="step4" x="756" y="170" width="382" height="26" rx="7" fill="#26140B" stroke="#382218" stroke-width="1" />
+    <text class="mono" x="768" y="187" font-size="10.5" font-weight="600" fill="#FF9A5C">04</text>
+    <text class="sans" x="796" y="187" font-size="12" font-weight="500" fill="#FFF6EF">Verify</text>
+    <text class="mono" x="1126" y="187" text-anchor="end" font-size="10.5" font-weight="600" fill="#62D8C6">done</text>
+
+    <!-- Grounded Cited Answer Box (Warm Ivory) -->
+    <rect x="756" y="208" width="382" height="62" rx="10" fill="#FFF6EF" />
+    <text class="sans" x="770" y="230" font-size="11.5" font-weight="600" fill="#1A0E08">Grounded reply verified directly from your sources.</text>
+
+    <rect x="770" y="240" width="106" height="20" rx="5" fill="#FFEDD5" />
+    <text class="mono" x="823" y="253" text-anchor="middle" font-size="9.5" font-weight="700" fill="#C2410C">policy.pdf · p4</text>
+
+    <rect x="884" y="240" width="104" height="20" rx="5" fill="#FFEDD5" />
+    <text class="mono" x="936" y="253" text-anchor="middle" font-size="9.5" font-weight="700" fill="#C2410C">billing-faq.md</text>
+
+    <text class="mono" x="1126" y="253" text-anchor="end" font-size="9.5" font-weight="600" fill="#6E625B">94.2% · 02 src</text>
+  </g>
+</svg>

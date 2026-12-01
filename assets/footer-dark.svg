@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="104" viewBox="0 0 1200 104" role="img" aria-label="Custom RAG systems and AI automation, built end to end — from the first demo to the server it runs on. SaifCodes.">
+  <defs>
+    <clipPath id="footerCard">
+      <rect x="1" y="1" width="1198" height="102" rx="14" />
+    </clipPath>
+    <radialGradient id="footerGlow" cx="50%" cy="0%" r="65%">
+      <stop offset="0%" stop-color="#C2410C" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#C2410C" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C2410C" />
+      <stop offset="100%" stop-color="#FF5B14" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footerCard)">
+    <rect x="1" y="1" width="1198" height="102" fill="#1A0E08" />
+    <rect x="1" y="1" width="1198" height="102" fill="url(#footerGlow)" />
+  </g>
+  <rect x="1" y="1" width="1198" height="102" rx="14" fill="none" stroke="#3B251B" stroke-width="1.5" />
+  <rect x="540" y="1" width="120" height="2.5" rx="1.25" fill="url(#accentBar)" />
+
+  <text class="sans" x="600" y="48" text-anchor="middle" font-size="15.5" font-weight="500" fill="#FFF6EF">“Custom RAG systems and AI automation, built end to end — from the first demo to the server it runs on.”</text>
+  <text class="mono" x="600" y="76" text-anchor="middle" font-size="11.5" font-weight="600" fill="#FF9A5C" letter-spacing="1.6">SAIFCODES. · MUHAMMAD SAIF · SAIFCODES.COM</text>
+</svg>
